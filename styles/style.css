@@ -1,0 +1,59 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+:root {
+  --color-primary: #b9ff66;
+  --color-text: #000;
+}
+
+.page {
+  max-width: 1440px;
+  margin: 0 auto;
+  font-family:
+    'Space Grotesk',
+    -apple-system,  /* macOS + iOS */
+    BlinkMacSystemFont, /* macOs reserve */
+    'Segoe UI', /* Windows */
+    Roboto, /* Android + Linux */
+    Oxygen, Ubuntu, Cantarell, /* Linux reserve */
+    'Helvetica Neue', sans-serif; /* old devices universal fallback */
+  font-size: 18px;
+  color: var(--color-text);
+}
+
+.page__section {
+  padding-right: 100px;
+  padding-left: 100px;
+}
+
+.page__section-title {
+  display: flex;
+  gap: 40px;
+}
+
+.page__section-heading {
+  padding: 0 7px;
+  flex-shrink: 1;
+  border-radius: 7px;
+  font-size: 40px;
+  font-weight: 500;
+  background-color: var(--color-primary);
+}
+
+.page__section-subheading {
+  max-width: 580px;
+}
+
+/*
+.page__text {}
+*/
